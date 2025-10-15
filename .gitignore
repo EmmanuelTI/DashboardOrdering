@@ -1,0 +1,57 @@
+.DS_Store
+node_modules/
+yarn.lock
+package-lock.json
+npm-debug.log
+.idea/
+dist/
+
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+jspm_packages/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*.local
+
+# Cache
+.cache/
+vite.config.ts
+*.tsbuildinfo
+
+# Testing
+coverage/
+*.lcov
+
+# Optional: lockfiles (if you switch between npm/yarn/pnpm)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Optional: Firebase, Netlify, or other deployment configs
+firebase.json
+netlify.toml
